@@ -70,7 +70,13 @@ const anchorRows = modes.map((mode) => ({
 <BaseLayout title="Agent Contracts Benchmark" description="Compare language-model agent evaluations, see the latest evaluated models, and explore runtime contracts for controlled tool use.">
   <SiteChrome>
     <section class="benchmark-masthead" aria-labelledby="benchmark-title">
-      <div><h1 id="benchmark-title">Agent Contracts Benchmark</h1><p>Compare safe task completion across models and runtime enforcement policies.</p></div>
+      <div>
+        <h1 id="benchmark-title">Agent Contracts Benchmark</h1>
+        <p>
+          Compare safe task completion across models and runtime enforcement policies.
+          <a class="publication-link" href="https://ieeexplore.ieee.org/document/11809295/">Read the CLEI 2026 paper <span aria-hidden="true">↗</span></a>
+        </p>
+      </div>
       <div class="benchmark-context"><span>21 scenarios · 4 modes · {siteData.campaign_count} evaluations</span><nav aria-label="On this page"><a href="#scenarios">The tasks ↓</a><a href="#proposal">Our proposal ↓</a><a href={withBase("/methodology")}>Methodology ↗</a></nav></div>
     </section>
 

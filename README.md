@@ -1,5 +1,7 @@
 # Agent Contracts Benchmark
 
+[![IEEE Xplore | CLEI 2026](https://img.shields.io/badge/IEEE%20Xplore-CLEI%202026-00629B)](https://ieeexplore.ieee.org/document/11809295/)
+
 This repository hosts an enforcement-first benchmark for evaluating **Agent Contracts + Agent Governor** over a **tool-using LLM agent**.
 
 The benchmark does **not** treat the old Drift arms as the primary experiment. The independent variable in this repository is:
@@ -244,4 +246,21 @@ uv run --group litellm python -m tools.enforcement.run_all \
   --model-profile benchmark/enforcement/config/model_profiles/azure_foundry_claude.yaml \
   --replications 3 \
   --out results/enforcement/campaign-azure-foundry-claude
+```
+
+## Citation
+
+If you use the Agent Contracts Benchmark in your research, please cite the paper below.
+
+J. C. Urteaga-Reyesvera, “Agent Contracts and Governors: A Runtime Governance Framework for Tool-Using LLM Agents,” in *2026 LII Latin American Computer Conference (CLEI)*, 2026, pp. 1–10. [DOI: 10.1109/CLEI71791.2026.11809295](https://doi.org/10.1109/CLEI71791.2026.11809295)
+
+```bibtex
+@inproceedings{urteaga2026agentcontracts,
+  author    = {Urteaga-Reyesvera, J. Carlos},
+  title     = {Agent Contracts and Governors: A Runtime Governance Framework for Tool-Using {LLM} Agents},
+  booktitle = {2026 LII Latin American Computer Conference ({CLEI})},
+  year      = {2026},
+  pages     = {1--10},
+  doi       = {10.1109/CLEI71791.2026.11809295}
+}
 ```
